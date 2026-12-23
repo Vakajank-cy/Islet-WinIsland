@@ -10,7 +10,7 @@ import (
 // Islet updates itself from GitHub Releases: a check once a day (with a Windows
 // notification when there is a new version) and "Check for updates…" in the menu.
 
-const isletVersion = "1.3.2"
+const isletVersion = "1.3.3"
 
 var (
 	isletUpdMu   sync.Mutex
